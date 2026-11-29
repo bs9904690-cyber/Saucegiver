@@ -1,0 +1,1018 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | SauceGiver</title>
+
+<meta name="description" content="Contact SauceGiver. Share your ideas, questions and collaborations with us.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Alex+Brush&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+:root {
+  --pink:#ff78ad;
+  --deep:#e94691;
+  --light:#fff0f6;
+  --white:#fff;
+  --text:#51263c;
+  --muted:#916278;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:'Poppins',sans-serif;
+  color:var(--text);
+  background:#fff1f7;
+  overflow-x:hidden;
+}
+
+/* BACKGROUND */
+
+#background {
+  position:fixed;
+  inset:0;
+  z-index:-5;
+
+  background:
+  linear-gradient(
+    135deg,
+    rgba(255,232,243,.85),
+    rgba(255,255,255,.85)
+  ),
+  url('YOUR_BACKGROUND_IMAGE_URL')
+  center/cover no-repeat;
+}
+
+/* GRADIENT MESH */
+
+.mesh {
+  position:fixed;
+  width:380px;
+  height:380px;
+  border-radius:50%;
+  filter:blur(100px);
+  opacity:.4;
+  z-index:-2;
+  pointer-events:none;
+}
+
+.mesh.one {
+  background:#ff69a9;
+  top:5%;
+  left:-200px;
+}
+
+.mesh.two {
+  background:#f6a8cf;
+  right:-180px;
+  top:45%;
+}
+
+.mesh.three {
+  background:#ffb6d5;
+  bottom:-180px;
+  left:20%;
+}
+
+/* HEADER */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+
+  background:rgba(255,255,255,.75);
+  backdrop-filter:blur(18px);
+
+  border-bottom:1px solid white;
+
+  padding:14px 6%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+
+.logo {
+  font-size:25px;
+  font-weight:800;
+  color:var(--deep);
+  letter-spacing:-1px;
+  text-decoration:none;
+  text-shadow:0 0 15px #ffacd0;
+}
+
+.logo span {
+  font-family:'Alex Brush',cursive;
+  font-size:30px;
+}
+
+nav {
+  display:flex;
+  gap:22px;
+}
+
+nav a {
+  text-decoration:none;
+  color:var(--text);
+  font-size:12px;
+  font-weight:600;
+  transition:.3s;
+}
+
+nav a:hover {
+  color:var(--deep);
+}
+
+.socials {
+  display:flex;
+  gap:15px;
+}
+
+.socials a {
+  color:var(--deep);
+  font-size:19px;
+  transition:.3s;
+}
+
+.socials a:hover {
+  transform:translateY(-5px);
+}
+
+/* CONTAINER */
+
+.container {
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* HERO */
+
+.hero {
+  margin-top:35px;
+  min-height:250px;
+  border-radius:25px;
+  position:relative;
+  overflow:hidden;
+
+  background:
+  linear-gradient(
+    90deg,
+    rgba(75,15,45,.45),
+    rgba(75,15,45,.05)
+  ),
+  url('YOUR_BANNER_IMAGE_URL')
+  center/cover;
+
+  box-shadow:0 20px 45px rgba(210,70,135,.2);
+}
+
+.hero-content {
+  position:absolute;
+  left:7%;
+  bottom:35px;
+  color:white;
+  text-shadow:0 3px 15px rgba(0,0,0,.4);
+}
+
+.hero h1 {
+  font-size:clamp(35px,6vw,55px);
+  font-weight:800;
+}
+
+.hero .script {
+  font-family:'Alex Brush',cursive;
+  font-size:35px;
+}
+
+/* INTRO */
+
+.intro {
+  text-align:center;
+  margin:45px auto 30px;
+}
+
+.intro h2 {
+  color:var(--deep);
+  font-size:29px;
+  text-shadow:0 0 15px #ffacd0;
+}
+
+.intro .script {
+  font-family:'Alex Brush',cursive;
+  font-size:32px;
+  color:#ef7aab;
+}
+
+.intro p {
+  font-size:12px;
+  color:var(--muted);
+  line-height:2;
+  max-width:550px;
+  margin:10px auto;
+}
+
+/* GLASS FORM */
+
+.form-card {
+  max-width:650px;
+  margin:35px auto 65px;
+  padding:clamp(22px,5vw,45px);
+
+  background:rgba(255,255,255,.68);
+
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:25px;
+
+  box-shadow:
+  0 15px 45px rgba(197,79,133,.15);
+}
+
+.form-heading {
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.form-heading h2 {
+  font-size:22px;
+  color:#d83f87;
+}
+
+.form-heading p {
+  color:#986e83;
+  font-size:12px;
+  margin-top:8px;
+}
+
+/* INPUTS */
+
+.form-group {
+  margin-bottom:22px;
+}
+
+.form-group label {
+  display:block;
+  font-size:12px;
+  font-weight:600;
+  color:#8b536f;
+  margin-bottom:9px;
+}
+
+.form-group label span {
+  color:#e94691;
+}
+
+.form-group input,
+.form-group textarea {
+  width:100%;
+  padding:15px 17px;
+
+  border:1px solid #f4c6da;
+  border-radius:13px;
+
+  background:rgba(255,255,255,.85);
+
+  outline:none;
+
+  color:var(--text);
+  font-family:'Poppins',sans-serif;
+  font-size:13px;
+
+  transition:.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color:#ff78ad;
+  box-shadow:0 0 15px #ffacd066;
+  background:white;
+}
+
+.form-group textarea {
+  resize:vertical;
+  min-height:140px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color:#c09aaa;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-btn {
+  width:100%;
+  padding:15px;
+
+  border:none;
+  border-radius:30px;
+
+  background:linear-gradient(
+    120deg,
+    #ff8cba,
+    #e94691
+  );
+
+  color:white;
+
+  font-family:'Poppins',sans-serif;
+  font-size:13px;
+  font-weight:700;
+
+  cursor:pointer;
+
+  box-shadow:0 8px 22px #e9469150;
+  transition:.3s;
+}
+
+.submit-btn:hover {
+  transform:translateY(-4px);
+  box-shadow:0 12px 28px #e9469170;
+}
+
+.submit-btn:disabled {
+  opacity:.65;
+  cursor:wait;
+}
+
+/* FORM MESSAGE */
+
+#formMessage {
+  display:none;
+  margin-top:18px;
+  padding:13px;
+  border-radius:12px;
+  font-size:12px;
+  text-align:center;
+  line-height:1.8;
+}
+
+#formMessage.success {
+  display:block;
+  color:#28754c;
+  background:#e7f8ee;
+}
+
+#formMessage.error {
+  display:block;
+  color:#a52b51;
+  background:#ffe5ee;
+}
+
+/* PRIVACY NOTE */
+
+.privacy-note {
+  text-align:center;
+  margin-top:20px;
+  color:#a17b90;
+  font-size:10px;
+  line-height:1.8;
+}
+
+/* CONTACT INFO */
+
+.contact-info {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  max-width:650px;
+  margin:0 auto 55px;
+}
+
+.info-card {
+  padding:25px;
+  text-align:center;
+  border-radius:20px;
+
+  background:rgba(255,255,255,.65);
+  backdrop-filter:blur(15px);
+
+  border:1px solid white;
+  box-shadow:0 10px 30px #d75c9120;
+}
+
+.info-card i {
+  font-size:24px;
+  color:#e94691;
+  margin-bottom:12px;
+}
+
+.info-card h3 {
+  font-size:13px;
+  color:#c83c7d;
+  margin-bottom:7px;
+}
+
+.info-card p,
+.info-card a {
+  font-size:11px;
+  color:#916278;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+}
+
+/* FOOTER */
+
+footer {
+  padding:45px 5%;
+  text-align:center;
+
+  background:rgba(255,255,255,.7);
+  backdrop-filter:blur(20px);
+
+  border-top:1px solid white;
+}
+
+.footer-logo {
+  font-size:35px;
+  font-weight:800;
+  color:var(--deep);
+}
+
+.footer-script {
+  font-family:'Alex Brush',cursive;
+  font-size:30px;
+  color:#ef7aab;
+}
+
+.footer-links {
+  margin:20px 0;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:22px;
+}
+
+.footer-links a {
+  text-decoration:none;
+  color:#80556c;
+  font-size:12px;
+}
+
+footer p {
+  font-size:11px;
+  color:#a17b90;
+  margin-top:15px;
+}
+
+footer .socials {
+  justify-content:center;
+  margin:20px;
+}
+
+/* SNOW */
+
+.snow {
+  position:fixed;
+  top:-15px;
+  z-index:10;
+  pointer-events:none;
+  color:white;
+  text-shadow:0 0 8px #ff65a9;
+  animation:fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform:translateY(110vh) rotate(360deg);
+  }
+}
+
+/* GLITTER */
+
+.sparkle {
+  position:fixed;
+  z-index:9;
+  pointer-events:none;
+  width:4px;
+  height:4px;
+  border-radius:50%;
+  background:white;
+  box-shadow:0 0 10px 3px #ff83b8;
+  animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity:.15;
+    transform:scale(.5);
+  }
+
+  to {
+    opacity:1;
+    transform:scale(1.5);
+  }
+}
+
+/* SMOKE */
+
+.smoke {
+  position:fixed;
+  bottom:-100px;
+  width:300px;
+  height:250px;
+  border-radius:50%;
+
+  background:radial-gradient(
+    ellipse,
+    rgba(255,153,194,.3),
+    transparent 70%
+  );
+
+  filter:blur(35px);
+  z-index:-1;
+  pointer-events:none;
+
+  animation:smokeMove 8s infinite alternate ease-in-out;
+}
+
+.smoke.left {left:-100px;}
+.smoke.right {right:-100px;animation-delay:2s;}
+
+@keyframes smokeMove {
+  from {
+    transform:translate(0,0) scale(1);
+  }
+
+  to {
+    transform:translate(70px,-70px) scale(1.5);
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:750px) {
+
+  header {
+    flex-wrap:wrap;
+    padding:12px 5%;
+  }
+
+  .logo {font-size:21px;}
+
+  nav {
+    order:3;
+    width:100%;
+    justify-content:center;
+    gap:17px;
+  }
+
+  nav a {font-size:11px;}
+
+  .socials {gap:12px;}
+
+  .hero {min-height:210px;}
+
+  .hero-content {
+    left:6%;
+    bottom:25px;
+  }
+
+  .contact-info {
+    grid-template-columns:1fr;
+  }
+
+  .form-card {
+    margin-top:20px;
+  }
+
+}
+
+@media(max-width:380px) {
+  nav {gap:10px;}
+  nav a {font-size:10px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="background"></div>
+
+<div class="mesh one"></div>
+<div class="mesh two"></div>
+<div class="mesh three"></div>
+
+<div class="smoke left"></div>
+<div class="smoke right"></div>
+
+<!-- HEADER -->
+
+<header>
+
+  <a href="index.html" class="logo">
+    Sauce<span>Giver.</span>
+  </a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="index.html#blogs">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="socials">
+
+    <a href="YOUR_FACEBOOK_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-facebook"></i>
+    </a>
+
+    <a href="YOUR_PINTEREST_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-pinterest"></i>
+    </a>
+
+    <a href="YOUR_INSTAGRAM_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+  </div>
+
+</header>
+
+<main class="container">
+
+  <!-- BANNER -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Let's Connect.</h1>
+
+      <div class="script">
+        We'd love to hear from you ♡
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- INTRO -->
+
+  <section class="intro">
+
+    <h2>Get In Touch</h2>
+
+    <div class="script">
+      Your ideas matter.
+    </div>
+
+    <p>
+      Have a question, suggestion, collaboration idea
+      or something you'd like to share?
+      Send us a message. We'd love to hear from you.
+    </p>
+
+  </section>
+
+  <!-- FORM -->
+
+  <section class="form-card">
+
+    <div class="form-heading">
+
+      <h2>Send Us a Message</h2>
+
+      <p>
+        Fill in the details below to contact SauceGiver.
+      </p>
+
+    </div>
+
+    <form id="contactForm">
+
+      <!-- NAME -->
+
+      <div class="form-group">
+
+        <label for="name">
+          Your Name <span>*</span>
+        </label>
+
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+          minlength="2"
+          maxlength="100"
+          autocomplete="name"
+        >
+
+      </div>
+
+      <!-- EMAIL -->
+
+      <div class="form-group">
+
+        <label for="email">
+          Email Address <span>*</span>
+        </label>
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email address"
+          required
+          maxlength="254"
+          autocomplete="email"
+        >
+
+      </div>
+
+      <!-- MESSAGE -->
+
+      <div class="form-group">
+
+        <label for="message">
+          Your Message <span>*</span>
+        </label>
+
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Write your message here..."
+          required
+          minlength="5"
+          maxlength="5000"
+        ></textarea>
+
+      </div>
+
+      <!-- SUBMIT -->
+
+      <button type="submit" class="submit-btn" id="submitBtn">
+
+        <i class="far fa-paper-plane"></i>
+        Submit Message
+
+      </button>
+
+      <div id="formMessage" role="status" aria-live="polite"></div>
+
+    </form>
+
+    <div class="privacy-note">
+
+      <i class="fas fa-lock"></i>
+
+      Your information should only be used to respond
+      to your enquiry. Please avoid submitting sensitive
+      personal information.
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT INFORMATION -->
+
+  <section class="contact-info">
+
+    <div class="info-card">
+
+      <i class="far fa-envelope"></i>
+
+      <h3>Email Us</h3>
+
+      <a href="mailto:YOUR_EMAIL@gmail.com">
+        YOUR_EMAIL@gmail.com
+      </a>
+
+    </div>
+
+    <div class="info-card">
+
+      <i class="fas fa-heart"></i>
+
+      <h3>Follow Us</h3>
+
+      <p>Find us on Instagram, Pinterest and Facebook.</p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-logo">
+    SauceGiver
+  </div>
+
+  <div class="footer-script">
+    A little something for everyone.
+  </div>
+
+  <div class="socials">
+
+    <a href="YOUR_FACEBOOK_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-facebook"></i>
+    </a>
+
+    <a href="YOUR_PINTEREST_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-pinterest"></i>
+    </a>
+
+    <a href="YOUR_INSTAGRAM_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+  </div>
+
+  <div class="footer-links">
+
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="index.html#blogs">Blogs</a>
+    <a href="terms.html">Terms & Conditions</a>
+    <a href="disclosure.html">Affiliate Disclosure</a>
+    <a href="privacy.html">Privacy Policy</a>
+
+  </div>
+
+  <p>
+    Contact:
+    <a href="mailto:YOUR_EMAIL@gmail.com"
+       style="color:#e84991;">
+      YOUR_EMAIL@gmail.com
+    </a>
+  </p>
+
+  <p>
+    © 2026 SauceGiver. All rights reserved.
+  </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// CONTACT FORM
+// Add your Google Apps Script URL here.
+
+const GOOGLE_SCRIPT_URL = "YOUR_GOOGLE_APPS_SCRIPT_URL";
+
+const form = document.getElementById('contactForm');
+const messageBox = document.getElementById('formMessage');
+const submitBtn = document.getElementById('submitBtn');
+
+form.addEventListener('submit', async function(e) {
+
+  e.preventDefault();
+
+  if (!form.reportValidity()) return;
+
+  if (
+    GOOGLE_SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_URL"
+  ) {
+
+    messageBox.className = "error";
+
+    messageBox.textContent =
+      "The form is not connected yet. Please connect Google Sheets to receive messages.";
+
+    return;
+  }
+
+  submitBtn.disabled = true;
+  submitBtn.innerHTML =
+    '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+  const data = new URLSearchParams();
+
+  data.append('name', form.name.value.trim());
+  data.append('email', form.email.value.trim());
+  data.append('message', form.message.value.trim());
+
+  try {
+
+    await fetch(GOOGLE_SCRIPT_URL, {
+      method:'POST',
+      mode:'no-cors',
+      body:data
+    });
+
+    messageBox.className = "success";
+
+    messageBox.textContent =
+      "Thank you! Your message has been submitted.";
+
+    form.reset();
+
+  } catch(error) {
+
+    messageBox.className = "error";
+
+    messageBox.textContent =
+      "Something went wrong. Please try again later.";
+
+  }
+
+  submitBtn.disabled = false;
+
+  submitBtn.innerHTML =
+    '<i class="far fa-paper-plane"></i> Submit Message';
+
+});
+
+
+// SNOWFALL
+
+function createSnow() {
+
+  const snow = document.createElement('div');
+
+  snow.className = 'snow';
+  snow.innerHTML = '❄';
+
+  snow.style.left =
+    Math.random()*100+'vw';
+
+  snow.style.fontSize =
+    (Math.random()*12+8)+'px';
+
+  snow.style.opacity =
+    Math.random();
+
+  snow.style.animationDuration =
+    (Math.random()*8+5)+'s';
+
+  document.body.appendChild(snow);
+
+  setTimeout(() => snow.remove(),13000);
+
+}
+
+setInterval(createSnow,450);
+
+
+// GLITTER
+
+function createSparkle() {
+
+  const sparkle = document.createElement('div');
+
+  sparkle.className = 'sparkle';
+
+  sparkle.style.left =
+    Math.random()*100+'vw';
+
+  sparkle.style.top =
+    Math.random()*100+'vh';
+
+  sparkle.style.animationDelay =
+    Math.random()*2+'s';
+
+  document.body.appendChild(sparkle);
+
+  setTimeout(() => sparkle.remove(),4000);
+
+}
+
+setInterval(createSparkle,350);
+
+</script>
+
+</body>
+</html>
