@@ -1,0 +1,947 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f6">
+<title>Privacy Policy | SauceGiver</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+  --pink: #ff78ad;
+  --deep-pink: #e94691;
+  --light-pink: #fff0f6;
+  --white: #ffffff;
+  --text: #51263c;
+  --muted: #805b70;
+  --glass: rgba(255,255,255,.76);
+  --border: rgba(255,120,173,.25);
+  --shadow: 0 15px 45px rgba(190,75,125,.13);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background-color: var(--light-pink);
+  background-image:
+    linear-gradient(rgba(255,240,246,.83),rgba(255,240,246,.91)),
+    url("YOUR_BACKGROUND_IMAGE_URL");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* NAVIGATION */
+
+header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 13px 6%;
+  background: rgba(255,255,255,.78);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 5px 25px rgba(180,70,120,.06);
+}
+
+.navbar {
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--deep-pink);
+  text-decoration: none;
+  text-shadow: 0 0 15px rgba(233,70,145,.25);
+}
+
+.logo span {
+  font-family: 'Alex Brush', cursive;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.nav-links {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--deep-pink);
+}
+
+.menu-btn {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: var(--deep-pink);
+  font-size: 23px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  max-width: 1250px;
+  min-height: 300px;
+  margin: 35px auto;
+  width: 90%;
+  padding: 65px 25px;
+  border-radius: 28px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    linear-gradient(90deg,rgba(73,25,52,.42),rgba(180,55,110,.23)),
+    url("YOUR_BANNER_IMAGE_URL") center/cover no-repeat,
+    linear-gradient(135deg,#ffb7d2,#ffe4ef);
+  box-shadow: var(--shadow);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg,transparent,rgba(255,255,255,.2),transparent);
+  animation: shine 6s infinite linear;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  animation: float 5s ease-in-out infinite;
+}
+
+.hero .eyebrow {
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  color: white;
+  font-size: clamp(35px,7vw,65px);
+  font-weight: 800;
+  line-height: 1.15;
+  text-shadow: 0 0 12px #ff78ad, 0 0 28px rgba(255,255,255,.7);
+  margin: 12px 0;
+}
+
+.hero h1 span {
+  font-family: 'Alex Brush', cursive;
+  font-weight: 400;
+  font-size: 1.15em;
+}
+
+.hero p {
+  color: white;
+  font-size: 13px;
+  letter-spacing: .5px;
+}
+
+/* PAGE LAYOUT */
+
+.page-layout {
+  max-width: 1250px;
+  width: 90%;
+  margin: 45px auto 90px;
+  display: grid;
+  grid-template-columns: 255px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* TABLE OF CONTENTS */
+
+.toc {
+  position: sticky;
+  top: 95px;
+  padding: 25px 20px;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+}
+
+.toc h3 {
+  color: var(--deep-pink);
+  font-size: 15px;
+  margin-bottom: 17px;
+}
+
+.toc a {
+  display: block;
+  padding: 9px 10px;
+  margin: 3px 0;
+  border-radius: 10px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 500;
+  transition: .3s;
+}
+
+.toc a:hover {
+  background: #ffe2ee;
+  color: var(--deep-pink);
+  transform: translateX(4px);
+}
+
+/* POLICY CONTENT */
+
+.policy {
+  padding: clamp(22px,4vw,48px);
+  background: var(--glass);
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 28px;
+  backdrop-filter: blur(20px);
+  box-shadow: var(--shadow);
+  animation: appear .8s ease both;
+}
+
+.last-updated {
+  display: inline-block;
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #ffe2ee;
+  color: var(--deep-pink);
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.policy-intro {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.policy-intro h2 {
+  font-size: 23px;
+  color: var(--deep-pink);
+  margin-bottom: 10px;
+}
+
+.policy-section {
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 100px;
+}
+
+.policy-section h2 {
+  font-size: 17px;
+  color: var(--deep-pink);
+  margin-bottom: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.policy-section h2 span {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: linear-gradient(135deg,#ff78ad,#e94691);
+  color: white;
+  font-size: 12px;
+  box-shadow: 0 5px 15px rgba(233,70,145,.2);
+}
+
+.policy-section h3 {
+  font-size: 13px;
+  color: var(--text);
+  margin: 17px 0 8px;
+}
+
+.policy-section p,
+.policy-section li {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 2;
+}
+
+.policy-section ul {
+  padding-left: 22px;
+  margin: 9px 0;
+}
+
+.policy-section li::marker {
+  color: var(--deep-pink);
+}
+
+.policy-section a {
+  color: var(--deep-pink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.policy-section a:hover {
+  text-decoration: underline;
+}
+
+.contact-card {
+  margin-top: 15px;
+  padding: 22px;
+  background: linear-gradient(135deg,#fff0f6,#ffe0ed);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.contact-card p {
+  margin: 7px 0;
+}
+
+/* FOOTER */
+
+footer {
+  position: relative;
+  overflow: hidden;
+  padding: 55px 6% 25px;
+  text-align: center;
+  background: rgba(255,255,255,.83);
+  backdrop-filter: blur(18px);
+  border-top: 1px solid var(--border);
+}
+
+.footer-logo {
+  font-size: 31px;
+  font-weight: 800;
+  color: var(--deep-pink);
+}
+
+.footer-logo span {
+  font-family: 'Alex Brush', cursive;
+  font-weight: 400;
+}
+
+.footer-text {
+  max-width: 480px;
+  margin: 12px auto 20px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: var(--deep-pink);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  margin: 25px 0;
+}
+
+.socials a {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(135deg,var(--pink),var(--deep-pink));
+  text-decoration: none;
+  box-shadow: 0 5px 16px rgba(233,70,145,.2);
+  transition: .3s;
+}
+
+.socials a:hover {
+  transform: translateY(-5px) rotate(8deg);
+  box-shadow: 0 9px 22px rgba(233,70,145,.3);
+}
+
+.copyright {
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: #9b7186;
+  font-size: 10px;
+}
+
+/* SNOW */
+
+.snowflake {
+  position: fixed;
+  top: -15px;
+  z-index: 500;
+  pointer-events: none;
+  color: white;
+  text-shadow: 0 0 8px #ff78ad;
+  animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+  to {
+    transform: translate3d(80px,110vh,0) rotate(360deg);
+  }
+}
+
+/* GLITTER */
+
+.glitter {
+  position: fixed;
+  z-index: 400;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 8px 2px #ff78ad;
+  pointer-events: none;
+  animation: sparkle 2.5s infinite ease-in-out;
+}
+
+@keyframes sparkle {
+  0%,100% {opacity: .15; transform: scale(.5);}
+  50% {opacity: 1; transform: scale(1.5);}
+}
+
+/* BOTTOM SMOKE */
+
+.smoke-area {
+  position: fixed;
+  bottom: -55px;
+  left: 0;
+  width: 100%;
+  height: 170px;
+  overflow: hidden;
+  z-index: 300;
+  pointer-events: none;
+  opacity: .48;
+}
+
+.smoke {
+  position: absolute;
+  bottom: -70px;
+  width: 240px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse,rgba(255,255,255,.8),rgba(255,120,173,.12),transparent 70%);
+  filter: blur(25px);
+  animation: smokeMove 12s infinite ease-in-out;
+}
+
+.smoke:nth-child(1) {left: 0; animation-delay: 0s;}
+.smoke:nth-child(2) {left: 30%; animation-delay: 3s;}
+.smoke:nth-child(3) {right: 0; animation-delay: 6s;}
+
+@keyframes smokeMove {
+  0%,100% {transform: translate(0,0) scale(1); opacity: .3;}
+  50% {transform: translate(70px,-50px) scale(1.5); opacity: .8;}
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+  0%,100% {transform: translateY(0);}
+  50% {transform: translateY(-9px);}
+}
+
+@keyframes shine {
+  0% {transform: translateX(-100%);}
+  100% {transform: translateX(100%);}
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(25px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .toc {
+    position: relative;
+    top: auto;
+  }
+
+  .toc-list {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 2px 10px;
+  }
+}
+
+@media(max-width:650px) {
+  header {padding: 12px 5%;}
+
+  .logo {font-size: 24px;}
+
+  .menu-btn {display: block;}
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 20px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.open {display: flex;}
+
+  .hero {
+    min-height: 230px;
+    margin: 22px auto;
+    padding: 45px 15px;
+    border-radius: 20px;
+  }
+
+  .page-layout {
+    width: 92%;
+    margin: 25px auto 60px;
+    gap: 18px;
+  }
+
+  .policy {
+    padding: 22px 18px;
+    border-radius: 20px;
+  }
+
+  .policy-section h2 {font-size: 15px;}
+  .policy-section p,
+  .policy-section li {font-size: 11px;}
+
+  .toc {padding: 20px 15px;}
+  .toc-list {grid-template-columns: 1fr 1fr;}
+  .toc a {font-size: 10px;}
+
+  footer {padding: 40px 5% 22px;}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Sauce<span>Giver</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="index.html#blogs">Blogs</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html" class="active">Privacy</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">SAUCEGIVER · YOUR PRIVACY MATTERS</div>
+    <h1>Privacy <span>Policy</span></h1>
+    <p>Transparency, trust and a better fashion discovery experience.</p>
+  </div>
+</section>
+
+<main class="page-layout">
+
+  <aside class="toc">
+    <h3><i class="fa-solid fa-list"></i> On This Page</h3>
+    <div class="toc-list">
+      <a href="#section1">01. Information We Collect</a>
+      <a href="#section2">02. How We Use Information</a>
+      <a href="#section3">03. Cookies</a>
+      <a href="#section4">04. Affiliate Links</a>
+      <a href="#section5">05. Third-Party Services</a>
+      <a href="#section6">06. Data Sharing</a>
+      <a href="#section7">07. Security & Storage</a>
+      <a href="#section8">08. Your Privacy Rights</a>
+      <a href="#section9">09. Children's Privacy</a>
+      <a href="#section10">10. External Links</a>
+      <a href="#section11">11. International Transfers</a>
+      <a href="#section12">12. Policy Changes</a>
+      <a href="#section13">13. Contact Us</a>
+    </div>
+  </aside>
+
+  <article class="policy">
+
+    <div class="last-updated">
+      <i class="fa-regular fa-calendar"></i>
+      Last Updated: November 30, 2026
+    </div>
+
+    <div class="policy-intro">
+      <h2>Welcome to SauceGiver!</h2>
+      <p>Your privacy is important to us. This Privacy Policy explains how we collect, use, store, and protect information when you visit or interact with our website.</p>
+      <br>
+      <p>SauceGiver is a fashion discovery and affiliate marketing platform that showcases clothing, footwear, handbags, jewellery, beauty products, and fashion accessories from various third-party retailers.</p>
+      <br>
+      <p>By accessing or using our website, you acknowledge that you have read and understood this Privacy Policy.</p>
+    </div>
+
+    <section class="policy-section" id="section1">
+      <h2><span>01</span> Information We Collect</h2>
+      <p>We may collect certain information when you visit or interact with our website.</p>
+
+      <h3>A. Personal Information</h3>
+      <p>We may collect personal information that you voluntarily provide, such as:</p>
+      <ul>
+        <li>Name</li>
+        <li>Email address</li>
+        <li>Information submitted through contact forms</li>
+        <li>Messages, feedback, or enquiries</li>
+      </ul>
+      <p>You are not required to provide personal information simply to browse our website.</p>
+
+      <h3>B. Automatically Collected Information</h3>
+      <p>When you visit our website, certain technical information may be collected automatically, including:</p>
+      <ul>
+        <li>IP address</li>
+        <li>Browser type and version</li>
+        <li>Device type</li>
+        <li>Operating system</li>
+        <li>Pages visited</li>
+        <li>Date and time of visits</li>
+        <li>Referring website or source</li>
+        <li>General website usage information</li>
+      </ul>
+      <p>This information helps us understand how visitors interact with our website and improve the user experience.</p>
+    </section>
+
+    <section class="policy-section" id="section2">
+      <h2><span>02</span> How We Use Your Information</h2>
+      <p>We may use collected information for the following purposes:</p>
+      <ul>
+        <li>To operate and maintain our website.</li>
+        <li>To respond to enquiries and messages.</li>
+        <li>To improve website functionality and user experience.</li>
+        <li>To understand visitor interests and browsing patterns.</li>
+        <li>To analyse website traffic and performance.</li>
+        <li>To identify technical issues and prevent fraudulent activities.</li>
+        <li>To communicate important website updates when appropriate.</li>
+        <li>To maintain website security.</li>
+      </ul>
+      <p>We do not collect personal information for purposes unrelated to our website operations without an appropriate legal basis.</p>
+    </section>
+
+    <section class="policy-section" id="section3">
+      <h2><span>03</span> Cookies and Tracking Technologies</h2>
+      <p>Our website may use cookies and similar tracking technologies to improve functionality and understand visitor behaviour.</p>
+      <p>Cookies are small text files stored on your device when you visit a website.</p>
+      <p>We may use cookies for:</p>
+      <ul>
+        <li>Website functionality.</li>
+        <li>Understanding website traffic.</li>
+        <li>Analysing visitor behaviour.</li>
+        <li>Remembering certain preferences.</li>
+        <li>Measuring the performance of affiliate links.</li>
+        <li>Advertising and marketing purposes, where applicable.</li>
+      </ul>
+      <p>You can manage or disable cookies through your browser settings.</p>
+      <p>Please note that disabling certain cookies may affect some website features.</p>
+      <p>Where required by applicable law, we will obtain consent before using non-essential cookies or similar tracking technologies.</p>
+    </section>
+
+    <section class="policy-section" id="section4">
+      <h2><span>04</span> Affiliate Links and Third-Party Websites</h2>
+      <p>Our website participates in affiliate marketing programmes.</p>
+      <p>This means some product links may be affiliate links. When you click on these links and make a qualifying purchase, we may earn a commission at no additional cost to you.</p>
+      <p>Affiliate networks and third-party retailers may use cookies, tracking technologies, or similar methods to identify referrals and attribute purchases.</p>
+      <p>When you click an affiliate link, you may be redirected to an external shopping website.</p>
+      <p>Please understand that:</p>
+      <ul>
+        <li>We do not control third-party websites.</li>
+        <li>External websites may collect information independently.</li>
+        <li>Their privacy practices may differ from ours.</li>
+        <li>Their cookies and tracking technologies are governed by their own policies.</li>
+        <li>We are not responsible for the privacy practices of external retailers.</li>
+      </ul>
+      <p>We encourage you to review the Privacy Policy of every third-party website you visit.</p>
+    </section>
+
+    <section class="policy-section" id="section5">
+      <h2><span>05</span> Third-Party Services</h2>
+      <p>We may use third-party services to support website operations, analytics, advertising, communication, and affiliate marketing.</p>
+      <p>These services may include:</p>
+      <ul>
+        <li>Website hosting providers.</li>
+        <li>Website analytics platforms.</li>
+        <li>Affiliate marketing networks.</li>
+        <li>Advertising partners.</li>
+        <li>Contact form and communication services.</li>
+        <li>Social media platforms.</li>
+      </ul>
+      <p>These third-party providers may process certain information according to their own privacy policies and applicable agreements.</p>
+      <p>We do not control how independent third-party platforms process information outside our website.</p>
+    </section>
+
+    <section class="policy-section" id="section6">
+      <h2><span>06</span> Data Sharing and Disclosure</h2>
+      <p>We do not sell visitors' personal information.</p>
+      <p>However, we may share limited information in the following circumstances:</p>
+      <ul>
+        <li><strong>Service providers:</strong> When necessary for website hosting, analytics, security, or other operational services.</li>
+        <li><strong>Affiliate partners:</strong> When necessary to measure referrals and track qualifying purchases.</li>
+        <li><strong>Legal requirements:</strong> When disclosure is required by applicable laws, regulations, or legal processes.</li>
+        <li><strong>Security purposes:</strong> When necessary to protect our website, visitors, or legal rights.</li>
+      </ul>
+      <p>We only aim to share information that is reasonably necessary for the relevant purpose.</p>
+    </section>
+
+    <section class="policy-section" id="section7">
+      <h2><span>07</span> Data Storage and Security</h2>
+      <p>We take reasonable technical and organisational measures to protect information collected through our website against unauthorized access, misuse, alteration, disclosure, or loss.</p>
+      <p>However, no internet transmission or electronic storage system can be guaranteed to be completely secure.</p>
+      <p>We cannot guarantee absolute security of information transmitted over the internet.</p>
+      <p>We retain personal information only for as long as reasonably necessary for the purposes described in this Privacy Policy or as required by applicable law.</p>
+    </section>
+
+    <section class="policy-section" id="section8">
+      <h2><span>08</span> Your Privacy Rights</h2>
+      <p>Depending on applicable laws, you may have certain rights regarding your personal information, including:</p>
+      <ul>
+        <li>Requesting access to your personal information.</li>
+        <li>Requesting correction of inaccurate information.</li>
+        <li>Requesting deletion of personal information, where applicable.</li>
+        <li>Withdrawing consent where processing is based on consent.</li>
+        <li>Raising concerns or submitting privacy-related complaints.</li>
+      </ul>
+      <p>To exercise applicable privacy rights, you may contact us using the details provided below.</p>
+      <p>We will review and respond to requests in accordance with applicable legal requirements.</p>
+    </section>
+
+    <section class="policy-section" id="section9">
+      <h2><span>09</span> Children's Privacy</h2>
+      <p>Our website is intended for a general audience and is not knowingly designed to collect personal information from children in violation of applicable privacy laws.</p>
+      <p>We do not knowingly collect personal information from children where parental consent or other legal authorization is required but has not been obtained.</p>
+      <p>If you believe that a child has provided personal information to us unlawfully, please contact us so that we can review the matter and take appropriate action.</p>
+    </section>
+
+    <section class="policy-section" id="section10">
+      <h2><span>10</span> External Links</h2>
+      <p>Our website may contain links to third-party websites, including fashion retailers, shopping platforms, and social media services.</p>
+      <p>We are not responsible for the content, privacy practices, security, or policies of external websites.</p>
+      <p>Visiting an external website is at your own discretion.</p>
+      <p>We recommend reviewing the privacy policies of those websites before sharing personal information.</p>
+    </section>
+
+    <section class="policy-section" id="section11">
+      <h2><span>11</span> International Data Transfers</h2>
+      <p>Some third-party service providers, affiliate networks, or hosting platforms may operate outside your country.</p>
+      <p>As a result, information may be processed or stored in other countries, subject to applicable data protection laws and safeguards.</p>
+      <p>We encourage visitors to review the privacy policies of relevant third-party services.</p>
+    </section>
+
+    <section class="policy-section" id="section12">
+      <h2><span>12</span> Changes to This Privacy Policy</h2>
+      <p>We may update or modify this Privacy Policy from time to time to reflect changes in our website operations, services, technology, or applicable legal requirements.</p>
+      <p>Any updates will be published on this page with a revised Last Updated date.</p>
+      <p>We encourage visitors to review this page periodically.</p>
+    </section>
+
+    <section class="policy-section" id="section13">
+      <h2><span>13</span> Contact Us</h2>
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or the handling of your personal information, please contact us.</p>
+
+      <div class="contact-card">
+        <p><strong><i class="fa-solid fa-globe"></i> Website:</strong>
+          <a href="YOUR_WEBSITE_URL">YOUR_WEBSITE_URL</a>
+        </p>
+        <p><strong><i class="fa-solid fa-envelope"></i> Email:</strong>
+          <a href="mailto:YOUR_CONTACT_EMAIL">YOUR_CONTACT_EMAIL</a>
+        </p>
+        <p><a href="contact.html">Visit our Contact Page →</a></p>
+      </div>
+    </section>
+
+    <div class="policy-intro" style="margin-top:25px;margin-bottom:0;">
+      <h2>Thank You for Visiting SauceGiver!</h2>
+      <p>Your privacy matters to us. We aim to provide a safe, transparent, and enjoyable fashion discovery experience.</p>
+    </div>
+
+  </article>
+</main>
+
+<footer>
+  <div class="footer-logo">Sauce<span>Giver</span></div>
+
+  <p class="footer-text">
+    Discover your style. Explore fashion. Find pieces you love.
+    Your destination for fashion inspiration and discovery.
+  </p>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="index.html#blogs">Blogs</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms & Conditions</a>
+    <a href="affilatedisclosure.html">Affiliate Disclosure</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+
+  <div class="socials">
+    <a href="YOUR_INSTAGRAM_URL" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="YOUR_FACEBOOK_URL" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="YOUR_PINTEREST_URL" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+      <i class="fa-brands fa-pinterest-p"></i>
+    </a>
+  </div>
+
+  <div class="copyright">
+    © 2026 SauceGiver. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- BOTTOM SMOKE -->
+<div class="smoke-area" aria-hidden="true">
+  <div class="smoke"></div>
+  <div class="smoke"></div>
+  <div class="smoke"></div>
+</div>
+
+<script>
+// MOBILE NAVIGATION
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(isOpen));
+  menuBtn.innerHTML = isOpen
+    ? '<i class="fa-solid fa-xmark"></i>'
+    : '<i class="fa-solid fa-bars"></i>';
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  });
+});
+
+// FALLING SNOW
+const snowSymbols = ["❄", "❅", "✧", "·"];
+
+function createSnow() {
+  const snow = document.createElement("div");
+  snow.className = "snowflake";
+  snow.textContent = snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (Math.random() * 10 + 8) + "px";
+  snow.style.opacity = Math.random() * .7 + .2;
+  snow.style.animationDuration = (Math.random() * 8 + 7) + "s";
+
+  document.body.appendChild(snow);
+  setTimeout(() => snow.remove(), 16000);
+}
+
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  setInterval(createSnow, 350);
+}
+
+// GLITTER PARTICLES
+function createGlitter() {
+  const glitter = document.createElement("div");
+  glitter.className = "glitter";
+
+  glitter.style.left = Math.random() * 100 + "vw";
+  glitter.style.top = Math.random() * 100 + "vh";
+  glitter.style.animationDelay = Math.random() * 3 + "s";
+
+  document.body.appendChild(glitter);
+  setTimeout(() => glitter.remove(), 3000);
+}
+
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  setInterval(createGlitter, 250);
+}
+</script>
+
+</body>
+</html>
