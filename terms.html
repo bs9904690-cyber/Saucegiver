@@ -1,0 +1,1379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Terms & Conditions | SauceGiver</title>
+
+<meta name="description" content="Read the Terms and Conditions governing the use of SauceGiver, a fashion discovery and affiliate marketing platform.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Alex+Brush&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+:root {
+  --pink:#ff78ad;
+  --deep:#e94691;
+  --light:#fff0f6;
+  --white:#fff;
+  --text:#51263c;
+  --muted:#916278;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  font-family:'Poppins',sans-serif;
+  color:var(--text);
+  background:#fff1f7;
+  overflow-x:hidden;
+  line-height:1.8;
+}
+
+/* BACKGROUND */
+
+#background {
+  position:fixed;
+  inset:0;
+  z-index:-5;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,232,243,.88),
+      rgba(255,255,255,.88)
+    ),
+    url('YOUR_BACKGROUND_IMAGE_URL')
+    center/cover no-repeat;
+}
+
+/* GRADIENT MESH */
+
+.mesh {
+  position:fixed;
+  width:380px;
+  height:380px;
+  border-radius:50%;
+  filter:blur(100px);
+  opacity:.4;
+  z-index:-2;
+  pointer-events:none;
+}
+
+.mesh.one {
+  background:#ff69a9;
+  top:5%;
+  left:-200px;
+}
+
+.mesh.two {
+  background:#f6a8cf;
+  right:-180px;
+  top:45%;
+}
+
+.mesh.three {
+  background:#ffb6d5;
+  bottom:-180px;
+  left:20%;
+}
+
+/* HEADER */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+
+  background:rgba(255,255,255,.8);
+  backdrop-filter:blur(18px);
+
+  border-bottom:1px solid white;
+
+  padding:14px 6%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+}
+
+.logo {
+  font-size:25px;
+  font-weight:800;
+  color:var(--deep);
+  letter-spacing:-1px;
+  text-decoration:none;
+  text-shadow:0 0 15px #ffacd0;
+}
+
+.logo span {
+  font-family:'Alex Brush',cursive;
+  font-size:30px;
+}
+
+nav {
+  display:flex;
+  gap:22px;
+}
+
+nav a {
+  text-decoration:none;
+  color:var(--text);
+  font-size:12px;
+  font-weight:600;
+  transition:.3s;
+}
+
+nav a:hover {
+  color:var(--deep);
+}
+
+.socials {
+  display:flex;
+  gap:15px;
+}
+
+.socials a {
+  color:var(--deep);
+  font-size:19px;
+  transition:.3s;
+}
+
+.socials a:hover {
+  transform:translateY(-5px);
+}
+
+/* CONTAINER */
+
+.container {
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+/* HERO */
+
+.hero {
+  margin-top:35px;
+  min-height:250px;
+  border-radius:25px;
+  position:relative;
+  overflow:hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(75,15,45,.55),
+      rgba(75,15,45,.05)
+    ),
+    url('YOUR_BANNER_IMAGE_URL')
+    center/cover;
+
+  box-shadow:0 20px 45px rgba(210,70,135,.2);
+}
+
+.hero-content {
+  position:absolute;
+  left:7%;
+  bottom:35px;
+  color:white;
+  text-shadow:0 3px 15px rgba(0,0,0,.4);
+}
+
+.hero h1 {
+  font-size:clamp(35px,6vw,55px);
+  font-weight:800;
+}
+
+.script {
+  font-family:'Alex Brush',cursive;
+  font-size:35px;
+}
+
+/* INTRO */
+
+.intro {
+  text-align:center;
+  margin:45px auto 30px;
+}
+
+.intro h2 {
+  color:var(--deep);
+  font-size:29px;
+  text-shadow:0 0 15px #ffacd0;
+}
+
+.intro .script {
+  font-size:32px;
+  color:#ef7aab;
+}
+
+.intro p {
+  font-size:12px;
+  color:var(--muted);
+  line-height:2;
+  max-width:600px;
+  margin:10px auto;
+}
+
+/* TERMS LAYOUT */
+
+.terms-layout {
+  display:grid;
+  grid-template-columns:250px 1fr;
+  gap:25px;
+  align-items:start;
+  margin:40px auto 70px;
+}
+
+/* CONTENT NAVIGATION */
+
+.toc {
+  position:sticky;
+  top:100px;
+
+  padding:25px 20px;
+
+  background:rgba(255,255,255,.72);
+  backdrop-filter:blur(20px);
+
+  border:1px solid white;
+  border-radius:20px;
+
+  box-shadow:0 12px 35px rgba(197,79,133,.12);
+}
+
+.toc h3 {
+  color:#d83f87;
+  font-size:15px;
+  margin-bottom:15px;
+}
+
+.toc-links {
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+}
+
+.toc a {
+  text-decoration:none;
+  color:#80556c;
+  font-size:10px;
+  padding:8px 10px;
+  border-radius:9px;
+  transition:.3s;
+  line-height:1.5;
+}
+
+.toc a:hover {
+  background:#ffe5f0;
+  color:var(--deep);
+  transform:translateX(3px);
+}
+
+/* TERMS CARD */
+
+.terms-card {
+  min-width:0;
+
+  padding:clamp(22px,4vw,45px);
+
+  background:rgba(255,255,255,.75);
+
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,.9);
+  border-radius:25px;
+
+  box-shadow:0 15px 45px rgba(197,79,133,.13);
+}
+
+/* DOCUMENT TOP */
+
+.document-top {
+  text-align:center;
+  padding-bottom:25px;
+  margin-bottom:30px;
+  border-bottom:1px solid #f5d5e3;
+}
+
+.document-top i {
+  font-size:30px;
+  color:#e94691;
+  margin-bottom:12px;
+}
+
+.document-top h2 {
+  color:#d83f87;
+  font-size:23px;
+  font-weight:700;
+}
+
+.document-top p {
+  color:#a17b90;
+  font-size:11px;
+  margin-top:7px;
+}
+
+/* SECTIONS */
+
+.term-section {
+  padding:22px 0;
+  border-bottom:1px solid #f8e3ec;
+  scroll-margin-top:100px;
+}
+
+.term-section:last-child {
+  border-bottom:none;
+}
+
+.term-section h3 {
+  color:#d83f87;
+  font-size:17px;
+  font-weight:700;
+  margin-bottom:12px;
+  line-height:1.5;
+}
+
+.term-section p {
+  color:#765267;
+  font-size:12px;
+  line-height:2;
+  margin-bottom:12px;
+}
+
+.term-section ul {
+  padding-left:22px;
+  margin:12px 0;
+}
+
+.term-section li {
+  color:#765267;
+  font-size:12px;
+  line-height:2;
+  padding-left:5px;
+  margin-bottom:5px;
+}
+
+.term-section li::marker {
+  color:#e94691;
+}
+
+.term-highlight {
+  background:#fff0f6;
+  border-left:3px solid #e94691;
+  border-radius:8px;
+  padding:15px 18px;
+  margin:15px 0;
+}
+
+.term-highlight p {
+  margin:0;
+}
+
+.term-section a {
+  color:#e94691;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.term-section a:hover {
+  text-decoration:underline;
+}
+
+/* FINAL MESSAGE */
+
+.final-message {
+  margin-top:25px;
+  padding:25px;
+  text-align:center;
+  background:linear-gradient(135deg,#fff0f6,#ffffff);
+  border:1px solid #f8d4e4;
+  border-radius:18px;
+}
+
+.final-message h3 {
+  color:#d83f87;
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.final-message .script {
+  color:#ef7aab;
+  font-size:29px;
+}
+
+.final-message p {
+  font-size:11px;
+  color:#916278;
+  margin-top:10px;
+}
+
+/* BACK TO TOP */
+
+.back-top {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  margin-top:25px;
+  padding:11px 22px;
+
+  background:linear-gradient(120deg,#ff8cba,#e94691);
+  color:white !important;
+  border-radius:30px;
+  font-size:11px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:0 8px 20px #e9469130;
+  transition:.3s;
+}
+
+.back-top:hover {
+  transform:translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+  padding:45px 5%;
+  text-align:center;
+
+  background:rgba(255,255,255,.8);
+  backdrop-filter:blur(20px);
+
+  border-top:1px solid white;
+}
+
+.footer-logo {
+  font-size:35px;
+  font-weight:800;
+  color:var(--deep);
+}
+
+.footer-script {
+  font-family:'Alex Brush',cursive;
+  font-size:30px;
+  color:#ef7aab;
+}
+
+.footer-links {
+  margin:20px 0;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:22px;
+}
+
+.footer-links a {
+  text-decoration:none;
+  color:#80556c;
+  font-size:12px;
+}
+
+footer p {
+  font-size:11px;
+  color:#a17b90;
+  margin-top:15px;
+}
+
+footer .socials {
+  justify-content:center;
+  margin:20px;
+}
+
+/* SNOW */
+
+.snow {
+  position:fixed;
+  top:-15px;
+  z-index:10;
+  pointer-events:none;
+  color:white;
+  text-shadow:0 0 8px #ff65a9;
+  animation:fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform:translateY(110vh) rotate(360deg);
+  }
+}
+
+/* GLITTER */
+
+.sparkle {
+  position:fixed;
+  z-index:9;
+  pointer-events:none;
+  width:4px;
+  height:4px;
+  border-radius:50%;
+  background:white;
+  box-shadow:0 0 10px 3px #ff83b8;
+  animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity:.15;
+    transform:scale(.5);
+  }
+
+  to {
+    opacity:1;
+    transform:scale(1.5);
+  }
+}
+
+/* SMOKE */
+
+.smoke {
+  position:fixed;
+  bottom:-100px;
+  width:300px;
+  height:250px;
+  border-radius:50%;
+
+  background:radial-gradient(
+    ellipse,
+    rgba(255,153,194,.3),
+    transparent 70%
+  );
+
+  filter:blur(35px);
+  z-index:-1;
+  pointer-events:none;
+
+  animation:smokeMove 8s infinite alternate ease-in-out;
+}
+
+.smoke.left {left:-100px;}
+.smoke.right {right:-100px;animation-delay:2s;}
+
+@keyframes smokeMove {
+  from {transform:translate(0,0) scale(1);}
+  to {transform:translate(70px,-70px) scale(1.5);}
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+
+  .terms-layout {
+    grid-template-columns:1fr;
+  }
+
+  .toc {
+    position:relative;
+    top:auto;
+  }
+
+  .toc-links {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:5px;
+  }
+
+}
+
+@media(max-width:750px) {
+
+  header {
+    flex-wrap:wrap;
+    padding:12px 5%;
+  }
+
+  .logo {font-size:21px;}
+
+  nav {
+    order:3;
+    width:100%;
+    justify-content:center;
+    gap:17px;
+  }
+
+  nav a {font-size:11px;}
+
+  .socials {gap:12px;}
+
+  .hero {min-height:210px;}
+
+  .hero-content {
+    left:6%;
+    bottom:25px;
+  }
+
+}
+
+@media(max-width:480px) {
+
+  .toc-links {
+    grid-template-columns:1fr;
+  }
+
+  .terms-card {
+    padding:20px 17px;
+  }
+
+  .term-section h3 {
+    font-size:15px;
+  }
+
+  .term-section p,
+  .term-section li {
+    font-size:11px;
+  }
+
+}
+
+@media(max-width:380px) {
+  nav {gap:10px;}
+  nav a {font-size:10px;}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto !important;
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="background"></div>
+
+<div class="mesh one"></div>
+<div class="mesh two"></div>
+<div class="mesh three"></div>
+
+<div class="smoke left"></div>
+<div class="smoke right"></div>
+
+<!-- HEADER -->
+
+<header>
+
+  <a href="index.html" class="logo">
+    Sauce<span>Giver.</span>
+  </a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="index.html#blogs">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="socials">
+
+    <a href="YOUR_FACEBOOK_URL"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Facebook">
+      <i class="fab fa-facebook"></i>
+    </a>
+
+    <a href="YOUR_PINTEREST_URL"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Pinterest">
+      <i class="fab fa-pinterest"></i>
+    </a>
+
+    <a href="YOUR_INSTAGRAM_URL"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+  </div>
+
+</header>
+
+<main class="container">
+
+  <!-- BANNER -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Our Terms.</h1>
+
+      <div class="script">
+        Transparency matters ♡
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- INTRO -->
+
+  <section class="intro">
+
+    <h2>Terms & Conditions</h2>
+
+    <div class="script">
+      A little clarity goes a long way.
+    </div>
+
+    <p>
+      Please read these terms carefully before exploring
+      our fashion discoveries, recommendations and
+      affiliate shopping links.
+    </p>
+
+  </section>
+
+  <!-- TERMS CONTENT -->
+
+  <div class="terms-layout">
+
+    <!-- TABLE OF CONTENTS -->
+
+    <aside class="toc">
+
+      <h3>
+        <i class="fas fa-list-ul"></i>
+        On This Page
+      </h3>
+
+      <div class="toc-links">
+
+        <a href="#section1">01. About Our Website</a>
+        <a href="#section2">02. Affiliate Disclosure</a>
+        <a href="#section3">03. Third-Party Websites</a>
+        <a href="#section4">04. Product Information</a>
+        <a href="#section5">05. Purchases & Payments</a>
+        <a href="#section6">06. Returns & Refunds</a>
+        <a href="#section7">07. Intellectual Property</a>
+        <a href="#section8">08. Acceptable Use</a>
+        <a href="#section9">09. Fashion Recommendations</a>
+        <a href="#section10">10. Limitation of Liability</a>
+        <a href="#section11">11. Privacy Policy</a>
+        <a href="#section12">12. Changes to Terms</a>
+        <a href="#section13">13. Governing Law</a>
+        <a href="#section14">14. Contact Us</a>
+
+      </div>
+
+    </aside>
+
+    <!-- MAIN DOCUMENT -->
+
+    <article class="terms-card">
+
+      <div class="document-top">
+
+        <i class="fas fa-file-contract"></i>
+
+        <h2>Terms & Conditions</h2>
+
+        <p>
+          Last Updated: November 30, 2026
+        </p>
+
+      </div>
+
+      <div class="term-section">
+
+        <p>
+          Welcome to <strong>SauceGiver</strong>!
+        </p>
+
+        <p>
+          These Terms & Conditions govern your access to
+          and use of our website. By visiting, browsing,
+          or using this website, you agree to comply with
+          these terms. If you do not agree with any part
+          of these terms, please discontinue using our website.
+        </p>
+
+        <p>
+          Please read these terms carefully before using
+          our services.
+        </p>
+
+      </div>
+
+      <section class="term-section" id="section1">
+
+        <h3>1. About Our Website</h3>
+
+        <p>
+          SauceGiver is a fashion discovery and affiliate
+          marketing platform that helps users explore
+          clothing, footwear, handbags, beauty products,
+          jewellery, and other fashion accessories from
+          various third-party online retailers.
+        </p>
+
+        <p>
+          Our website provides product recommendations,
+          fashion inspiration, curated collections, and
+          links to external shopping websites.
+        </p>
+
+        <div class="term-highlight">
+          <p>
+            <strong>Important:</strong> We do not directly
+            manufacture, own, stock, sell, package, or ship
+            the products displayed on our website unless
+            explicitly stated otherwise.
+          </p>
+        </div>
+
+      </section>
+
+      <section class="term-section" id="section2">
+
+        <h3>2. Affiliate Disclosure</h3>
+
+        <p>
+          Some of the links available on this website are
+          affiliate links.
+        </p>
+
+        <p>
+          This means that when you click on an affiliate
+          link and make a qualifying purchase from a
+          third-party retailer, we may earn a small
+          commission at no additional cost to you.
+        </p>
+
+        <p>
+          These commissions help us maintain and improve
+          our website and continue providing fashion-related
+          content and recommendations.
+        </p>
+
+        <p>
+          Our participation in affiliate marketing programmes
+          does not influence our commitment to providing
+          useful and relevant fashion discoveries.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section3">
+
+        <h3>3. Third-Party Websites and Services</h3>
+
+        <p>
+          Our website may contain links to external shopping
+          platforms and third-party websites, including
+          fashion retailers and online marketplaces.
+        </p>
+
+        <p>
+          When you click on these links, you will be
+          redirected to the respective third-party website.
+        </p>
+
+        <p>Please understand that:</p>
+
+        <ul>
+          <li>We do not control external websites.</li>
+          <li>We are not responsible for their content, policies, pricing, or services.</li>
+          <li>Each third-party website has its own Terms & Conditions and Privacy Policy.</li>
+          <li>Your purchases and interactions with external retailers are governed by their respective policies.</li>
+        </ul>
+
+        <p>
+          We recommend reviewing the terms and policies
+          of the retailer before making any purchase.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section4">
+
+        <h3>4. Product Information and Pricing</h3>
+
+        <p>
+          We make reasonable efforts to display accurate
+          product information, including product names,
+          descriptions, images, prices, discounts, and
+          availability.
+        </p>
+
+        <p>
+          However, product information may change without
+          notice.
+        </p>
+
+        <p>Since products are provided by third-party retailers:</p>
+
+        <ul>
+          <li>Prices may change at any time.</li>
+          <li>Discounts and promotional offers may expire.</li>
+          <li>Products may become unavailable.</li>
+          <li>Product images, colours, materials, and descriptions may differ from the actual product.</li>
+          <li>Shipping charges, taxes, and delivery times may vary.</li>
+        </ul>
+
+        <p>
+          We do not guarantee the accuracy, completeness,
+          or continued availability of third-party product
+          information.
+        </p>
+
+        <p>
+          Please verify all product details on the retailer's
+          website before purchasing.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section5">
+
+        <h3>5. Purchases, Payments and Orders</h3>
+
+        <p>
+          SauceGiver does not directly process orders or
+          payments for products displayed through affiliate
+          links.
+        </p>
+
+        <p>
+          All purchases are completed on the respective
+          third-party retailer's website.
+        </p>
+
+        <p>Therefore, we are not responsible for:</p>
+
+        <ul>
+          <li>Payment processing or transaction failures.</li>
+          <li>Order confirmation or cancellation.</li>
+          <li>Product quality or authenticity.</li>
+          <li>Shipping and delivery.</li>
+          <li>Returns, refunds, or exchanges.</li>
+          <li>Customer service provided by retailers.</li>
+        </ul>
+
+        <p>
+          For any purchase-related issues, please contact
+          the retailer directly.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section6">
+
+        <h3>6. Returns, Refunds and Exchanges</h3>
+
+        <p>
+          Our website does not establish or control the
+          return, refund, replacement, or exchange policies
+          of third-party retailers.
+        </p>
+
+        <p>
+          Each retailer has its own policies regarding
+          returns and refunds.
+        </p>
+
+        <p>
+          If you wish to return or exchange a product
+          purchased through an affiliate link, you must
+          contact the retailer from which you purchased
+          the product.
+        </p>
+
+        <p>
+          We cannot guarantee that a retailer will accept
+          a return or provide a refund.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section7">
+
+        <h3>7. Intellectual Property Rights</h3>
+
+        <p>
+          All original content published on SauceGiver,
+          including website design, branding, text, graphics,
+          logos, and original visual materials, is protected
+          by applicable intellectual property laws.
+        </p>
+
+        <p>You may not:</p>
+
+        <ul>
+          <li>Copy or reproduce our original content without permission.</li>
+          <li>Republish our content for commercial purposes without authorization.</li>
+          <li>Use our branding or logo without written permission.</li>
+          <li>Modify or redistribute our original materials without consent.</li>
+        </ul>
+
+        <p>
+          Product photographs, trademarks, logos, and other
+          materials belonging to third-party brands remain
+          the property of their respective owners.
+        </p>
+
+        <p>
+          Their appearance on our website does not imply
+          ownership or endorsement.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section8">
+
+        <h3>8. Acceptable Use</h3>
+
+        <p>By using our website, you agree not to:</p>
+
+        <ul>
+          <li>Use the website for unlawful purposes.</li>
+          <li>Attempt to damage, disrupt, or interfere with website functionality.</li>
+          <li>Upload malicious software or harmful code.</li>
+          <li>Attempt unauthorized access to our website or systems.</li>
+          <li>Copy or misuse website content.</li>
+          <li>Engage in fraudulent or misleading activities through our website.</li>
+        </ul>
+
+        <p>
+          We reserve the right to restrict access to users
+          who violate these terms.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section9">
+
+        <h3>9. Fashion Recommendations and Opinions</h3>
+
+        <p>
+          Our website may publish fashion inspiration,
+          styling suggestions, product collections, trend
+          discussions, and recommendations.
+        </p>
+
+        <p>
+          These materials are provided for general
+          informational and inspirational purposes.
+        </p>
+
+        <p>
+          Fashion preferences are subjective, and we do not
+          guarantee that a particular product, style, size,
+          or recommendation will meet your individual
+          expectations.
+        </p>
+
+        <p>
+          You should make purchasing decisions based on
+          your own preferences and research.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section10">
+
+        <h3>10. Limitation of Liability</h3>
+
+        <p>
+          To the maximum extent permitted by applicable law,
+          SauceGiver and its owners shall not be held liable
+          for any direct or indirect losses arising from:
+        </p>
+
+        <ul>
+          <li>Your use of our website.</li>
+          <li>Purchases made through third-party retailers.</li>
+          <li>Product defects or dissatisfaction.</li>
+          <li>Incorrect or outdated product information.</li>
+          <li>Shipping delays or order cancellations.</li>
+          <li>Third-party website errors or service interruptions.</li>
+          <li>Unauthorized access or technical issues beyond our reasonable control.</li>
+        </ul>
+
+        <p>
+          Nothing in these terms excludes liability that
+          cannot legally be excluded under applicable law.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section11">
+
+        <h3>11. Privacy Policy</h3>
+
+        <p>
+          Your privacy is important to us.
+        </p>
+
+        <p>
+          Our collection, use, and protection of personal
+          information are explained in our
+          <a href="privacy.html">Privacy Policy</a>.
+        </p>
+
+        <p>
+          By using our website, you acknowledge that you
+          should review our Privacy Policy to understand
+          how your information may be handled.
+        </p>
+
+        <p>
+          Please note that external shopping websites may
+          collect and process your information independently
+          under their own privacy policies.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section12">
+
+        <h3>12. Changes to These Terms</h3>
+
+        <p>
+          We reserve the right to update, modify, or replace
+          these Terms & Conditions at any time.
+        </p>
+
+        <p>
+          Any changes will be published on this page with
+          an updated revision date.
+        </p>
+
+        <p>
+          Your continued use of the website after changes
+          are published constitutes acceptance of the
+          updated terms, to the extent permitted by
+          applicable law.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section13">
+
+        <h3>13. Governing Law</h3>
+
+        <p>
+          These Terms & Conditions shall be governed by
+          and interpreted in accordance with the applicable
+          laws of India, without prejudice to any mandatory
+          consumer protection rights available under
+          applicable law.
+        </p>
+
+        <p>
+          Any disputes arising from the use of this website
+          shall be subject to the jurisdiction of the
+          competent courts in India.
+        </p>
+
+      </section>
+
+      <section class="term-section" id="section14">
+
+        <h3>14. Contact Us</h3>
+
+        <p>
+          If you have any questions, concerns, or requests
+          regarding these Terms & Conditions, you can
+          contact us through our website.
+        </p>
+
+        <ul>
+          <li>
+            Website:
+            <a href="YOUR_WEBSITE_URL">YOUR_WEBSITE_URL</a>
+          </li>
+
+          <li>
+            Email:
+            <a href="mailto:YOUR_CONTACT_EMAIL">YOUR_CONTACT_EMAIL</a>
+          </li>
+        </ul>
+
+        <p>
+          You can also visit our
+          <a href="contact.html">Contact page</a>
+          to send us a message.
+        </p>
+
+      </section>
+
+      <!-- CLOSING -->
+
+      <div class="final-message">
+
+        <h3>Thank You for Visiting SauceGiver!</h3>
+
+        <div class="script">
+          Your style, your choice ♡
+        </div>
+
+        <p>
+          Discover your style, explore new trends,
+          and shop through the retailers you love.
+        </p>
+
+        <p>
+          Fashion inspiration. Curated discoveries.
+          Your style, your choice.
+        </p>
+
+        <a href="#" class="back-top">
+          <i class="fas fa-arrow-up"></i>
+          Back to Top
+        </a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div class="footer-logo">
+    SauceGiver
+  </div>
+
+  <div class="footer-script">
+    A little something for everyone.
+  </div>
+
+  <div class="socials">
+
+    <a href="YOUR_FACEBOOK_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-facebook"></i>
+    </a>
+
+    <a href="YOUR_PINTEREST_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-pinterest"></i>
+    </a>
+
+    <a href="YOUR_INSTAGRAM_URL"
+       target="_blank"
+       rel="noopener noreferrer">
+      <i class="fab fa-instagram"></i>
+    </a>
+
+  </div>
+
+  <div class="footer-links">
+
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="index.html#blogs">Blogs</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms & Conditions</a>
+    <a href="disclosure.html">Affiliate Disclosure</a>
+    <a href="privacy.html">Privacy Policy</a>
+
+  </div>
+
+  <p>
+    Contact:
+    <a href="mailto:YOUR_CONTACT_EMAIL"
+       style="color:#e84991;">
+      YOUR_CONTACT_EMAIL
+    </a>
+  </p>
+
+  <p>
+    © 2026 SauceGiver. All rights reserved.
+  </p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// SNOWFALL
+
+function createSnow() {
+
+  const snow = document.createElement('div');
+
+  snow.className = 'snow';
+  snow.textContent = '❄';
+
+  snow.style.left = Math.random()*100+'vw';
+
+  snow.style.fontSize =
+    (Math.random()*12+8)+'px';
+
+  snow.style.opacity = Math.random();
+
+  snow.style.animationDuration =
+    (Math.random()*8+5)+'s';
+
+  document.body.appendChild(snow);
+
+  setTimeout(() => snow.remove(),13000);
+
+}
+
+setInterval(createSnow,700);
+
+
+// GLITTER
+
+function createSparkle() {
+
+  const sparkle = document.createElement('div');
+
+  sparkle.className = 'sparkle';
+
+  sparkle.style.left =
+    Math.random()*100+'vw';
+
+  sparkle.style.top =
+    Math.random()*100+'vh';
+
+  sparkle.style.animationDelay =
+    Math.random()*2+'s';
+
+  document.body.appendChild(sparkle);
+
+  setTimeout(() => sparkle.remove(),4000);
+
+}
+
+setInterval(createSparkle,500);
+
+</script>
+
+</body>
+</html>
