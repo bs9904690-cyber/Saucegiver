@@ -1175,7 +1175,7 @@ function loadReviews() {
   };
 
   script.src =
-    https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec +
+    GOOGLE_SCRIPT_URL +
     "?action=reviews&callback=" +
     encodeURIComponent(callbackName) +
     "&_=" + Date.now();
@@ -1255,7 +1255,7 @@ reviewForm.addEventListener("submit", function(event) {
   // Create a temporary form that posts to Apps Script in a hidden iframe.
   const temporaryForm = document.createElement("form");
   temporaryForm.method = "POST";
-  temporaryForm.action = https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec;
+  temporaryForm.action = GOOGLE_SCRIPT_URL;
   temporaryForm.target = "reviewResponseFrame";
   temporaryForm.style.display = "none";
 
