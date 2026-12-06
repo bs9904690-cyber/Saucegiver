@@ -1,0 +1,1381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f6">
+
+<title>Reviews | SauceGiver</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+:root {
+  --pink: #ff78ad;
+  --deep-pink: #e94691;
+  --light-pink: #fff0f6;
+  --white: #fff;
+  --text: #51263c;
+  --muted: #805b70;
+  --border: rgba(255,120,173,.25);
+  --glass: rgba(255,255,255,.78);
+  --shadow: 0 15px 45px rgba(190,75,125,.13);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background:
+    linear-gradient(rgba(255,240,246,.84),rgba(255,240,246,.93)),
+    url("YOUR_BACKGROUND_IMAGE_URL") center/cover fixed;
+  overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 13px 6%;
+  background: rgba(255,255,255,.82);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--deep-pink);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  text-decoration: none;
+}
+
+.logo span,
+.footer-logo span {
+  font-family: 'Alex Brush', cursive;
+  font-weight: 400;
+}
+
+.logo span {
+  font-size: 30px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--deep-pink);
+}
+
+.menu-btn {
+  display: none;
+  border: none;
+  background: transparent;
+  color: var(--deep-pink);
+  font-size: 23px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  width: 90%;
+  max-width: 1250px;
+  min-height: 310px;
+  margin: 35px auto;
+  border-radius: 28px;
+  padding: 55px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg,rgba(75,20,50,.40),rgba(200,60,120,.24)),
+    url("YOUR_BANNER_IMAGE_URL") center/cover no-repeat,
+    linear-gradient(135deg,#ffb7d2,#ffe4ef);
+  box-shadow: var(--shadow);
+}
+
+.hero-content {
+  position: relative;
+  animation: float 5s ease-in-out infinite;
+}
+
+.hero small {
+  color: white;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  color: white;
+  font-size: clamp(38px,7vw,68px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 12px 0;
+  text-shadow: 0 0 12px #ff78ad,0 0 30px rgba(255,255,255,.7);
+}
+
+.hero h1 span {
+  font-family: 'Alex Brush',cursive;
+  font-weight: 400;
+}
+
+.hero p {
+  color: white;
+  font-size: 13px;
+}
+
+/* GENERAL */
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: 45px auto 90px;
+}
+
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255,255,255,.9);
+  box-shadow: var(--shadow);
+  border-radius: 25px;
+}
+
+/* SUMMARY */
+
+.summary {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.summary h2 {
+  color: var(--deep-pink);
+  font-size: 37px;
+  line-height: 1.3;
+}
+
+.summary p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.average-stars {
+  color: #f4ae35;
+  font-size: 23px;
+  letter-spacing: 3px;
+  margin: 7px 0;
+}
+
+.summary-stat {
+  border-right: 1px solid var(--border);
+}
+
+.summary-stat:last-child {
+  border-right: none;
+}
+
+/* MAIN GRID */
+
+.review-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 25px;
+  align-items: start;
+}
+
+/* FORM */
+
+.form-card {
+  padding: 30px;
+  position: sticky;
+  top: 100px;
+}
+
+.section-title {
+  color: var(--deep-pink);
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 7px;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  outline: none;
+  padding: 13px 14px;
+  font-family: 'Poppins',sans-serif;
+  font-size: 12px;
+  color: var(--text);
+  background: rgba(255,255,255,.8);
+  transition: .3s;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(255,120,173,.12);
+}
+
+.star-picker {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+}
+
+.star-picker button {
+  border: none;
+  background: transparent;
+  color: #d8c8cf;
+  font-size: 28px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.star-picker button.selected,
+.star-picker button:hover {
+  color: #f4ae35;
+  transform: scale(1.12);
+}
+
+.rating-hint {
+  font-size: 10px;
+  color: var(--muted);
+  margin-left: 8px;
+}
+
+.submit-btn {
+  width: 100%;
+  border: none;
+  padding: 15px;
+  border-radius: 30px;
+  color: white;
+  font-family: 'Poppins',sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  cursor: pointer;
+  background: linear-gradient(135deg,var(--pink),var(--deep-pink));
+  box-shadow: 0 8px 20px rgba(233,70,145,.25);
+  transition: .3s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(233,70,145,.35);
+}
+
+.submit-btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.form-message {
+  display: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.form-message.success {
+  display: block;
+  color: #176b43;
+  background: #e7f8ef;
+}
+
+.form-message.error {
+  display: block;
+  color: #a52850;
+  background: #ffe5ee;
+}
+
+.privacy-note {
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.privacy-note i {
+  color: var(--deep-pink);
+}
+
+/* HONEYPOT */
+
+.trap-field {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+}
+
+/* REVIEW LIST */
+
+.reviews-card {
+  padding: 30px;
+}
+
+.review-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.review-heading h2 {
+  font-size: 21px;
+  color: var(--deep-pink);
+}
+
+.live-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 30px;
+  color: #16824e;
+  background: #e5f8ed;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #21b66c;
+  box-shadow: 0 0 8px #21b66c;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.review-item {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: rgba(255,255,255,.65);
+  transition: .3s;
+  animation: appear .6s ease both;
+}
+
+.review-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(190,75,125,.1);
+}
+
+.review-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  background: linear-gradient(135deg,#ffb1cf,#e94691);
+}
+
+.reviewer h3 {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.review-date {
+  color: #a17c90;
+  font-size: 9px;
+  margin-top: 3px;
+}
+
+.review-stars {
+  color: #f4ae35;
+  font-size: 13px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.review-text {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.9;
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+
+.loading,
+.empty-state {
+  padding: 35px 15px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.loading i {
+  color: var(--deep-pink);
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.refresh-btn {
+  border: 1px solid var(--border);
+  background: #fff0f6;
+  color: var(--deep-pink);
+  padding: 9px 14px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: 'Poppins',sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.refresh-btn:hover {
+  background: #ffe0ed;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 50px 6% 25px;
+  text-align: center;
+  background: rgba(255,255,255,.85);
+  backdrop-filter: blur(18px);
+  border-top: 1px solid var(--border);
+}
+
+.footer-logo {
+  font-size: 31px;
+  font-weight: 800;
+  color: var(--deep-pink);
+}
+
+.footer-text {
+  max-width: 480px;
+  margin: 12px auto 20px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: var(--deep-pink);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  margin: 25px 0;
+}
+
+.socials a {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(135deg,var(--pink),var(--deep-pink));
+  text-decoration: none;
+  transition: .3s;
+  box-shadow: 0 5px 16px rgba(233,70,145,.2);
+}
+
+.socials a:hover {
+  transform: translateY(-5px) rotate(8deg);
+}
+
+.copyright {
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: #9b7186;
+  font-size: 10px;
+}
+
+/* SNOW */
+
+.snowflake {
+  position: fixed;
+  top: -15px;
+  z-index: 500;
+  pointer-events: none;
+  color: white;
+  text-shadow: 0 0 8px #ff78ad;
+  animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+  to { transform: translate3d(80px,110vh,0) rotate(360deg); }
+}
+
+/* GLITTER */
+
+.glitter {
+  position: fixed;
+  z-index: 400;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 8px 2px #ff78ad;
+  pointer-events: none;
+  animation: sparkle 2.5s infinite ease-in-out;
+}
+
+@keyframes sparkle {
+  0%,100% {opacity:.15;transform:scale(.5);}
+  50% {opacity:1;transform:scale(1.5);}
+}
+
+/* BOTTOM SMOKE */
+
+.smoke-area {
+  position: fixed;
+  bottom: -55px;
+  left: 0;
+  width: 100%;
+  height: 170px;
+  overflow: hidden;
+  z-index: 300;
+  pointer-events: none;
+  opacity: .48;
+}
+
+.smoke {
+  position: absolute;
+  bottom: -70px;
+  width: 240px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse,rgba(255,255,255,.8),rgba(255,120,173,.12),transparent 70%);
+  filter: blur(25px);
+  animation: smokeMove 12s infinite ease-in-out;
+}
+
+.smoke:nth-child(1) {left:0;}
+.smoke:nth-child(2) {left:35%;animation-delay:3s;}
+.smoke:nth-child(3) {right:0;animation-delay:6s;}
+
+@keyframes smokeMove {
+  0%,100% {transform:translate(0,0) scale(1);opacity:.3;}
+  50% {transform:translate(70px,-50px) scale(1.5);opacity:.8;}
+}
+
+@keyframes float {
+  0%,100% {transform:translateY(0);}
+  50% {transform:translateY(-9px);}
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(15px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .review-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card {
+    position: relative;
+    top: auto;
+  }
+}
+
+@media(max-width:650px) {
+  header {padding:12px 5%;}
+
+  .logo {font-size:24px;}
+  .menu-btn {display:block;}
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    width:100%;
+    padding:20px 6%;
+    flex-direction:column;
+    background:rgba(255,255,255,.97);
+    gap:17px;
+  }
+
+  .nav-links.open {display:flex;}
+
+  .hero {
+    min-height:230px;
+    margin:22px auto;
+    border-radius:20px;
+  }
+
+  .container {
+    width:92%;
+    margin:25px auto 60px;
+  }
+
+  .summary {
+    padding:22px 12px;
+    gap:10px;
+  }
+
+  .summary h2 {font-size:27px;}
+  .average-stars {font-size:16px;letter-spacing:1px;}
+  .summary p {font-size:9px;}
+
+  .form-card,
+  .reviews-card {padding:22px 17px;}
+
+  .review-heading h2 {font-size:17px;}
+  .review-item {padding:15px;}
+  .review-stars {font-size:11px;letter-spacing:1px;}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    scroll-behavior:auto !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Sauce<span>Giver</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="index.html#blogs">Blogs</a>
+      <a href="reviews.html" class="active">Reviews</a>
+      <a href="contact.html">Contact</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <small>SAUCEGIVER · YOUR VOICE MATTERS</small>
+    <h1>Love It? <span>Review It.</span></h1>
+    <p>Share your experience and help our fashion community grow.</p>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- REVIEW SUMMARY -->
+
+  <section class="summary glass">
+    <div class="summary-stat">
+      <h2 id="averageRating">0.0</h2>
+      <div class="average-stars" id="averageStars">☆☆☆☆☆</div>
+      <p>Average Rating</p>
+    </div>
+
+    <div class="summary-stat">
+      <h2 id="totalReviews">0</h2>
+      <p>Total Reviews</p>
+    </div>
+
+    <div class="summary-stat">
+      <h2><i class="fa-solid fa-heart" style="font-size:30px;"></i></h2>
+      <p>Thank you for being here!</p>
+    </div>
+  </section>
+
+  <section class="review-layout">
+
+    <!-- REVIEW FORM -->
+
+    <div class="form-card glass">
+      <h2 class="section-title">Write a Review</h2>
+      <p class="section-subtitle">
+        Your feedback helps us improve and helps other visitors discover fashion they love.
+      </p>
+
+      <form id="reviewForm">
+
+        <div class="form-group">
+          <label for="name">Your Name *</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            maxlength="80"
+            placeholder="Enter your name"
+            autocomplete="name"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            maxlength="254"
+            placeholder="Enter your email"
+            autocomplete="email"
+            required>
+        </div>
+
+        <div class="form-group">
+          <label>Your Rating *</label>
+
+          <div class="star-picker" id="starPicker">
+            <button type="button" data-rating="1" aria-label="1 star">★</button>
+            <button type="button" data-rating="2" aria-label="2 stars">★</button>
+            <button type="button" data-rating="3" aria-label="3 stars">★</button>
+            <button type="button" data-rating="4" aria-label="4 stars">★</button>
+            <button type="button" data-rating="5" aria-label="5 stars">★</button>
+            <span class="rating-hint" id="ratingHint">Select stars</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="review">Your Review *</label>
+          <textarea
+            id="review"
+            name="review"
+            maxlength="1000"
+            placeholder="Tell us about your experience..."
+            required></textarea>
+        </div>
+
+        <!-- Hidden spam trap -->
+        <div class="trap-field" aria-hidden="true">
+          <label for="website">Leave this field empty</label>
+          <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="submit-btn" id="submitBtn">
+          <i class="fa-solid fa-paper-plane"></i>
+          SUBMIT YOUR REVIEW
+        </button>
+
+        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+
+        <p class="privacy-note">
+          <i class="fa-solid fa-lock"></i>
+          Your email address is kept private and will not appear on the public review page.
+        </p>
+
+      </form>
+    </div>
+
+    <!-- LIVE REVIEWS -->
+
+    <div class="reviews-card glass">
+      <div class="review-heading">
+        <h2>Community Reviews</h2>
+        <span class="live-label">
+          <span class="live-dot"></span>
+          LIVE
+        </span>
+      </div>
+
+      <p class="section-subtitle">
+        Real reviews submitted by our visitors.
+      </p>
+
+      <div class="review-list" id="reviewList">
+        <div class="loading">
+          <i class="fa-solid fa-spinner fa-spin"></i>
+          <p>Loading reviews...</p>
+        </div>
+      </div>
+
+      <button type="button" class="refresh-btn" id="refreshBtn">
+        <i class="fa-solid fa-rotate"></i> Refresh Reviews
+      </button>
+    </div>
+
+  </section>
+</main>
+
+<footer>
+  <div class="footer-logo">Sauce<span>Giver</span></div>
+
+  <p class="footer-text">
+    Discover your style. Explore fashion. Find pieces you love.
+    Your destination for fashion inspiration and discovery.
+  </p>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="index.html#blogs">Blogs</a>
+    <a href="contact.html">Contact</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="terms.html">Terms & Conditions</a>
+    <a href="disclosure.html">Affiliate Disclosure</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+
+  <div class="socials">
+    <a href="YOUR_INSTAGRAM_URL" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="YOUR_FACEBOOK_URL" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="YOUR_PINTEREST_URL" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+      <i class="fa-brands fa-pinterest-p"></i>
+    </a>
+  </div>
+
+  <div class="copyright">
+    © 2026 SauceGiver. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- Hidden iframe receives the Apps Script response -->
+<iframe
+  name="reviewResponseFrame"
+  id="reviewResponseFrame"
+  title="Review submission response"
+  style="display:none">
+</iframe>
+
+<!-- BOTTOM SMOKE -->
+<div class="smoke-area" aria-hidden="true">
+  <div class="smoke"></div>
+  <div class="smoke"></div>
+  <div class="smoke"></div>
+</div>
+
+<script>
+// ==========================================
+// 1. GOOGLE APPS SCRIPT WEB APP URL
+// ==========================================
+
+// Replace this with your deployed Apps Script URL ending in /exec
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec";
+
+// ==========================================
+// 2. MOBILE NAVIGATION
+// ==========================================
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  const open = navLinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(open));
+
+  menuBtn.innerHTML = open
+    ? '<i class="fa-solid fa-xmark"></i>'
+    : '<i class="fa-solid fa-bars"></i>';
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  });
+});
+
+// ==========================================
+// 3. STAR RATING SELECTOR
+// ==========================================
+
+let selectedRating = 0;
+
+const starButtons = document.querySelectorAll("#starPicker button");
+const ratingHint = document.getElementById("ratingHint");
+
+function updateStars() {
+  starButtons.forEach(button => {
+    const value = Number(button.dataset.rating);
+    button.classList.toggle("selected", value <= selectedRating);
+  });
+
+  ratingHint.textContent = selectedRating
+    ? selectedRating + " out of 5"
+    : "Select stars";
+}
+
+starButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    selectedRating = Number(button.dataset.rating);
+    updateStars();
+  });
+});
+
+// ==========================================
+// 4. LIVE REVIEW LOADING USING JSONP
+// ==========================================
+
+const reviewList = document.getElementById("reviewList");
+let currentReviews = [];
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[char]);
+}
+
+function formatDate(value) {
+  const date = new Date(value);
+
+  if (Number.isNaN(date.getTime())) return "Recently";
+
+  return date.toLocaleDateString(undefined, {
+    year: "numeric",
+    month: "short",
+    day: "numeric"
+  });
+}
+
+function renderReviews(reviews) {
+  currentReviews = Array.isArray(reviews) ? reviews : [];
+
+  const count = currentReviews.length;
+
+  const totalStars = currentReviews.reduce((sum, item) => {
+    const rating = Number(item.rating);
+    return sum + (rating >= 1 && rating <= 5 ? rating : 0);
+  }, 0);
+
+  const average = count ? totalStars / count : 0;
+
+  document.getElementById("totalReviews").textContent = count;
+  document.getElementById("averageRating").textContent = average.toFixed(1);
+
+  const rounded = Math.round(average);
+
+  document.getElementById("averageStars").textContent =
+    "★".repeat(rounded) + "☆".repeat(5 - rounded);
+
+  if (!count) {
+    reviewList.innerHTML = `
+      <div class="empty-state">
+        <i class="fa-regular fa-heart" style="font-size:30px;color:#e94691;"></i>
+        <p>No reviews yet.</p>
+        <p>Be the first to share your experience!</p>
+      </div>`;
+    return;
+  }
+
+  reviewList.innerHTML = currentReviews.map(item => {
+    const name = escapeHTML(item.name || "Visitor");
+    const review = escapeHTML(item.review || "");
+    const rating = Math.max(1, Math.min(5, Number(item.rating) || 0));
+    const date = escapeHTML(formatDate(item.date));
+    const initial = escapeHTML((item.name || "V").trim().charAt(0).toUpperCase());
+
+    return `
+      <article class="review-item">
+        <div class="review-top">
+          <div class="reviewer">
+            <div class="avatar">${initial}</div>
+            <div>
+              <h3>${name}</h3>
+              <div class="review-date">${date}</div>
+            </div>
+          </div>
+
+          <div class="review-stars" aria-label="${rating} out of 5 stars">
+            ${"★".repeat(rating)}${"☆".repeat(5-rating)}
+          </div>
+        </div>
+
+        <p class="review-text">${review}</p>
+      </article>`;
+  }).join("");
+}
+
+let reviewCallbackCounter = 0;
+
+function loadReviews() {
+  if (
+    !GOOGLE_SCRIPT_URL ||
+    GOOGLE_SCRIPT_URL.includes("https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec")
+  ) {
+    reviewList.innerHTML = `
+      <div class="empty-state">
+        Add your deployed Apps Script URL in the page code to load reviews.
+      </div>`;
+    return;
+  }
+
+  reviewList.innerHTML = `
+    <div class="loading">
+      <i class="fa-solid fa-spinner fa-spin"></i>
+      <p>Loading reviews...</p>
+    </div>`;
+
+  const callbackName = "sauceReviewCallback" + (++reviewCallbackCounter);
+  const script = document.createElement("script");
+  let finished = false;
+
+  const timeout = setTimeout(() => {
+    if (finished) return;
+    finished = true;
+    cleanup();
+
+    reviewList.innerHTML = `
+      <div class="empty-state">
+        Could not load reviews. Please try refreshing.
+      </div>`;
+  }, 15000);
+
+  function cleanup() {
+    clearTimeout(timeout);
+    delete window[callbackName];
+    script.remove();
+  }
+
+  window[callbackName] = function(data) {
+    if (finished) return;
+    finished = true;
+    cleanup();
+
+    if (data && data.success && Array.isArray(data.reviews)) {
+      renderReviews(data.reviews);
+    } else {
+      reviewList.innerHTML = `
+        <div class="empty-state">
+          Reviews are temporarily unavailable.
+        </div>`;
+    }
+  };
+
+  script.onerror = function() {
+    if (finished) return;
+    finished = true;
+    cleanup();
+
+    reviewList.innerHTML = `
+      <div class="empty-state">
+        Unable to connect to the review service.
+      </div>`;
+  };
+
+  script.src =
+    https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec +
+    "?action=reviews&callback=" +
+    encodeURIComponent(callbackName) +
+    "&_=" + Date.now();
+
+  document.body.appendChild(script);
+}
+
+document.getElementById("refreshBtn").addEventListener("click", loadReviews);
+
+// ==========================================
+// 5. REVIEW SUBMISSION
+// ==========================================
+
+const reviewForm = document.getElementById("reviewForm");
+const submitBtn = document.getElementById("submitBtn");
+const formMessage = document.getElementById("formMessage");
+
+const responseFrame = document.getElementById("reviewResponseFrame");
+
+let waitingForResponse = false;
+let responseTimeout;
+
+function showMessage(type, message) {
+  formMessage.className = "form-message " + type;
+  formMessage.textContent = message;
+}
+
+function resetSubmitButton() {
+  submitBtn.disabled = false;
+  submitBtn.innerHTML =
+    '<i class="fa-solid fa-paper-plane"></i> SUBMIT YOUR REVIEW';
+}
+
+reviewForm.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (waitingForResponse) return;
+
+  if (!selectedRating) {
+    showMessage("error", "Please select a star rating.");
+    return;
+  }
+
+  if (
+    !GOOGLE_SCRIPT_URL ||
+    GOOGLE_SCRIPT_URL.includes("https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec")
+  ) {
+    showMessage("error", "Please add your Google Apps Script URL first.");
+    return;
+  }
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const review = document.getElementById("review").value.trim();
+  const website = document.getElementById("website").value.trim();
+
+  if (!name || !email || !review) {
+    showMessage("error", "Please complete all required fields.");
+    return;
+  }
+
+  if (name.length > 80 || email.length > 254 || review.length > 1000) {
+    showMessage("error", "One or more fields exceed the allowed length.");
+    return;
+  }
+
+  waitingForResponse = true;
+  submitBtn.disabled = true;
+  submitBtn.innerHTML =
+    '<i class="fa-solid fa-spinner fa-spin"></i> SUBMITTING...';
+
+  showMessage("success", "Sending your review...");
+
+  const formData = new FormData(reviewForm);
+  formData.set("rating", String(selectedRating));
+
+  // Create a temporary form that posts to Apps Script in a hidden iframe.
+  const temporaryForm = document.createElement("form");
+  temporaryForm.method = "POST";
+  temporaryForm.action = https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec;
+  temporaryForm.target = "reviewResponseFrame";
+  temporaryForm.style.display = "none";
+
+  for (const [key, value] of formData.entries()) {
+    const input = document.createElement("input");
+    input.type = "hidden";
+    input.name = key;
+    input.value = String(value);
+    temporaryForm.appendChild(input);
+  }
+
+  document.body.appendChild(temporaryForm);
+
+  // Listen for the Apps Script response.
+  responseTimeout = setTimeout(() => {
+    if (!waitingForResponse) return;
+
+    waitingForResponse = false;
+    resetSubmitButton();
+
+    showMessage(
+      "error",
+      "We could not confirm your submission. Please check your connection and try again. Check the Reviews sheet before retrying to avoid a duplicate."
+    );
+  }, 20000);
+
+  temporaryForm.submit();
+  temporaryForm.remove();
+});
+
+// Receive response from the Apps Script page inside the iframe.
+window.addEventListener("message", function(event) {
+  const data = event.data;
+
+  if (
+    !data ||
+    data.type !== "saucegiver-review" ||
+    !waitingForResponse
+  ) return;
+
+  clearTimeout(responseTimeout);
+  waitingForResponse = false;
+  resetSubmitButton();
+
+  if (data.status === "success") {
+    showMessage(
+      "success",
+      "Thank you! Your review has been submitted successfully."
+    );
+
+    reviewForm.reset();
+    selectedRating = 0;
+    updateStars();
+
+    // Refresh the public review list after saving.
+    setTimeout(loadReviews, 1200);
+
+  } else {
+    showMessage(
+      "error",
+      "Your review could not be saved. Please check your details and try again."
+    );
+  }
+});
+
+// ==========================================
+// 6. FALLING SNOW
+// ==========================================
+
+const reducedMotion = window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches;
+
+const snowSymbols = ["❄", "❅", "✧", "·"];
+
+function createSnow() {
+  const snow = document.createElement("div");
+  snow.className = "snowflake";
+  snow.textContent =
+    snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (Math.random() * 10 + 8) + "px";
+  snow.style.opacity = Math.random() * .7 + .2;
+  snow.style.animationDuration = (Math.random() * 8 + 7) + "s";
+
+  document.body.appendChild(snow);
+  setTimeout(() => snow.remove(), 16000);
+}
+
+// ==========================================
+// 7. GLITTER
+// ==========================================
+
+function createGlitter() {
+  const glitter = document.createElement("div");
+  glitter.className = "glitter";
+  glitter.style.left = Math.random() * 100 + "vw";
+  glitter.style.top = Math.random() * 100 + "vh";
+  glitter.style.animationDelay = Math.random() * 3 + "s";
+
+  document.body.appendChild(glitter);
+  setTimeout(() => glitter.remove(), 3000);
+}
+
+if (!reducedMotion) {
+  setInterval(createSnow, 350);
+  setInterval(createGlitter, 250);
+}
+
+// ==========================================
+// 8. INITIAL LOAD AND AUTO REFRESH
+// ==========================================
+
+loadReviews();
+
+// Check for new reviews periodically.
+setInterval(loadReviews, 60000);
+
+</script>
+
+</body>
+</html>
