@@ -1112,7 +1112,7 @@ let reviewCallbackCounter = 0;
 function loadReviews() {
   if (
     !GOOGLE_SCRIPT_URL ||
-    GOOGLE_SCRIPT_URL.includes("https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec")
+    GOOGLE_SCRIPT_URL.includes("https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec")
   ) {
     reviewList.innerHTML = `
       <div class="empty-state">
@@ -1176,7 +1176,7 @@ function loadReviews() {
 
   script.src =
     GOOGLE_SCRIPT_URL +
-    "?action=reviews&callback=" +
+    "https://script.google.com/macros/s/AKfycbyylnXTPRTf5a6J_s60qpRr9ASjSTVUvSrcrrOUwoOyJlcKn1_l3wrr906HsuUvXsNp/exec?action=reviews&callback=" +
     encodeURIComponent(callbackName) +
     "&_=" + Date.now();
 
